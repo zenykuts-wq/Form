@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Замовлення Суші</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Замовлення Суші</h1>
+    <form action="#">
+        <div class="form-group">
+            <label for="name">Ім'я:</label>
+            <input type="text" id="name" name="name" required>
+        </div>
+
+        <div class="form-group">
+            <label for="address">Адреса доставки:</label>
+            <input type="text" id="address" name="address" required>
+        </div>
+
+        <div class="form-group">
+            <label for="phone">Телефон:</label>
+            <input type="tel" id="phone" name="phone" required>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+        </div>
+
+        <div class="form-group">
+            <label for="sticks_count">Кількість паличок:</label>
+            <input type="number" id="sticks_count" name="sticks_count" min="1" value="1">
+        </div>
+
+        <div class="form-group">
+            <label>Вид паличок:</label>
+            <div class="radio-group">
+                <input type="radio" id="regular" name="sticks_type" value="regular" checked>
+                <label for="regular">Звичайні</label>
+                
+                <input type="radio" id="training" name="sticks_type" value="training">
+                <label for="training">Навчальні</label>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="sushi_select">Оберіть суші:</label>
+            <select id="sushi_select" name="sushi_select">
+                <option value="philadelphia">Філадельфія</option>
+                <option value="california">Каліфорнія</option>
+                <option value="dragon">Зелений дракон</option>
+                <option value="maki">Макі з лососем</option>
+            </select>
+        </div>
+
+        <div class="form-group checkbox-group">
+            <input type="checkbox" id="napkins" name="napkins">
+            <label for="napkins">Чи потрібні серветки?</label>
+        </div>
+
+        <div class="form-group">
+            <label for="comment">Додатковий коментар:</label>
+            <textarea id="comment" name="comment" rows="4"></textarea>
+        </div>
+
+        <button type="submit">Замовити</button>
+    </form>
+</div>
+
+</body>
+</html>
